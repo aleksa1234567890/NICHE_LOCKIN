@@ -1,0 +1,2 @@
+# NICHE_LOCKIN
+NICHE LOCKIN discord bot
